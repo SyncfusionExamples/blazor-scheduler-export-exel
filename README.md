@@ -8,47 +8,41 @@ This sample demonstrates the Export to Excel functionality of the Blazor Schedul
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio Code
-- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
 ## How to run the project
 
 **Visual Studio 2026**:
 
 * Checkout this project to a location in your disk.
-* Open the project (`Scheduler_Excel_Export.csproj`) file.
+* Open the project (Wasm/Server -> `Scheduler_Excel_Export.csproj`) file.
 * Restore the NuGet packages.
 * Run the project.
 
 **Visual Studio Code**:
 
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
-
-For server,
+* Ensure that you are in the repository root directory where the (Wasm/Server -> `Scheduler_Excel_Export.csproj`) file is located.
+* Restore the project dependencies:
 
 ```bash
-cd blazor-scheduler-export-exel
-cd Scheduler_Export_Server
 dotnet restore
-dotnet run
 ```
 
-For WASM,
+* Run the application:
 
 ```bash
-cd blazor-scheduler-export-exel
-cd Scheduler_Export_Wasm
-dotnet restore
 dotnet run
 ```
 
 Open the URL displayed in the terminal after the application starts.
 
-## Documentation
+## References
 
-- **Framework Documentation**: https://blazor.syncfusion.com/documentation/introduction
-- **Scheduler Component**: https://help.syncfusion.com/scheduler-sdk/blazor/schedule/getting-started-with-server-app
-- **Export Feature**: https://help.syncfusion.com/scheduler-sdk/blazor/schedule/exporting#excel-exporting
-- **Online Examples**: https://blazor.syncfusion.com/demos/scheduler/export-to-excel?theme=fluent2
+- **Framework documentation**: https://blazor.syncfusion.com/documentation/introduction
+- **Scheduler component**: https://help.syncfusion.com/scheduler-sdk/blazor/schedule/getting-started-with-server-app
+- **Export feature**: https://help.syncfusion.com/scheduler-sdk/blazor/schedule/exporting#excel-exporting
+- **Online example**: https://blazor.syncfusion.com/demos/scheduler/export-to-excel?theme=fluent2
